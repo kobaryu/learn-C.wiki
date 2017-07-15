@@ -3,7 +3,7 @@ c++でのコードを書くための手始めにHello World!と表示させる�
 
     #include <iostream>
     
-    in  main()
+    int  main()
     {
       std::cout << "Hello, World" << std::endl;
     }
