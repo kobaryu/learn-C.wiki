@@ -10,7 +10,7 @@ Atoi(),Atof(),Atoll()を使用すれば解決。
 (https://root.cern.ch/doc/v608/classTString.html　を参照) 
  
 例）　　
-`string hoge ==  TString::Itoa(i , 10);//第一引数：数値、第二引数：何進数か`
-　　
-`TString hoge1 = "123";`
-`double  value = hoge1.Atoll();//これで"123"からdoubleへ変換完了`
+`string hoge ==  TString::Itoa(i , 10);//第一引数：数値、第二引数：何進数か`　　
+　　　　
+`TString hoge1 = "123";`　　
+`double  value = hoge1.Atoll();//これで"123"からdoubleへ変換完了`　　
