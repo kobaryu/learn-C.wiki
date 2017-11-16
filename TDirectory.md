@@ -3,5 +3,5 @@ ROOTを使っているとlibraryが競合している？か知らないがwindow
 以下ではその使い方をメモとして残しておく    
 (詳しくはhttps://root.cern.ch/doc/v608/classTDirectory.html　　を参照)    
    
-
+以下編集中
 
