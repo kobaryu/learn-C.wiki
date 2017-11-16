@@ -4,9 +4,9 @@ Welcome to the learn-C wiki!
 標準的な使い方とopencv,rootの使い方についてもまとめる予定です。
 あっている保証はないので万が一見つけ出して使用する場合は自己責任で
 
-目次
-C++  
+# 目次   
+## **C++**  
+     
   
-  
-ROOT  
+## **ROOT**  
 [String,->数値型の変換](https://github.com/kobaryu/learn-C/wiki/ROOT%E5%86%85%E3%81%A7%E3%81%AEstring---%E6%95%B0%E5%80%A4%E5%9E%8B%E5%A4%89%E6%8F%9B)
