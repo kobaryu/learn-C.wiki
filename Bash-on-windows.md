@@ -43,4 +43,4 @@ GUIを表示させるためにはXサーバーをWindowsでインストールす
 `cd - > /dev/null`   
 を入力しておく。   
     
-グラフを表示させるためにはgui表示させるための準備必要(ここを参照)    
+グラフを表示させるためにはgui表示させるための準備必要([ここ](https://github.com/kobaryu/learn-C/wiki/Bash-on-windows#bash-on-windows%E4%B8%8A%E3%81%A7%E3%81%AEgui%E3%81%AE%E8%A1%A8%E7%A4%BA%E3%82%92%E3%81%95%E3%81%9B%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E6%BA%96%E5%82%99)を参照)    
