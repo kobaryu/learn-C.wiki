@@ -13,11 +13,11 @@ GUIを表示させるためにはXサーバーをWindowsでインストールす
    x32verはこちら　　https://sourceforge.net/projects/vcxsrv/files/vcxsrv/    
 
 2. ダウンロードしたインストーラを起動して指示に従ってインストール   
-3. インストール後にデスクトップに出るVcXsrvのアイコンをクリックして起動する。
+3. インストール後にデスクトップに出るVcXsrvのアイコンをクリックして起動する。    
    (起動するとタスクバーにXsrvのアイコンが表示される。)
-
-ここまですると bash on windows 上で起動されたGUIを画面上に表示することが可能となる。
-参考:http://vogel.at.webry.info/201612/article_3.html    
+    
+ここまですると bash on windows 上で起動されたGUIを画面上に表示することが可能となる。    
+参考:http://vogel.at.webry.info/201612/article_3.html     
 
 ## ubuntuの保存ディレクトリ   
 
