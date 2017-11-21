@@ -14,4 +14,4 @@ Welcome to the learn-C wiki!
    
    
 ## **その他**     
-### [bash on windows]()
+### [bash on windows](https://github.com/kobaryu/learn-C/wiki/Bash-on-windows)
