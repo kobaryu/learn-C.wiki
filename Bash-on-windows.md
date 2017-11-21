@@ -19,10 +19,6 @@ GUIを表示させるためにはXサーバーをWindowsでインストールす
 ここまですると bash on windows 上で起動されたGUIを画面上に表示することが可能となる。    
 参考:http://vogel.at.webry.info/201612/article_3.html     
 
-## ubuntuの保存ディレクトリ   
-
-参考:https://www.kaitoy.xyz/2016/11/19/bow-do-not-change-linux-files-from-windows/   
-
 ## bash on windowsの使い方    
 
 ### windows上のディレクトリをbash in windowsで表示
