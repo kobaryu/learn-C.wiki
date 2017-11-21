@@ -1,7 +1,7 @@
-# bash on windows
-## 概要
+# bash on windows   
+## 概要   
 Windowsのアップデートでwindows上でlinuxが使用できるようになったのでその設定の仕方及び使い方の自分向け備忘録をここにまとめておく。    
-## 設定方法
+## 設定方法   
 ### bash on windowsを自分のパソコンで使用できるようにするための方法   
 
 
@@ -21,9 +21,11 @@ GUIを表示させるためにはXサーバーをWindowsでインストールす
 
 ## bash on windowsの使い方    
 
-### windows上のディレクトリをbash in windowsで表示
-    
-   
+### windows上のディレクトリをbash on windowsで表示
+コマンドライン上で   
+`cd /mnt/ドライブ名/…`   
+と打てばwindows上のフォルダーを見ることが可能   
+
 ### windous上でのbash on windowsの保存場所     
 
 参考:https://www.kaitoy.xyz/2016/11/19/bow-do-not-change-linux-files-from-windows/    
@@ -31,10 +33,10 @@ GUIを表示させるためにはXサーバーをWindowsでインストールす
 ## bash on windowsでのrootの使い方   
 基本的にはlinuxでやるようにgitでソースを引っ張ってきてビルドすればよい   
 しかし、makeの途中(52%の時点)でエラーが出てうまくいかなかったので   
-今回はrootのホームページからUbuntu16用コンパイル済みのファイルをダウンロードして対応   
+今回はrootのホームページからroot version 6.10.08のUbuntu16用コンパイル済みのファイルをダウンロードして対応   
 
-パスを通すには.bashrcへ   
-`cd ~/local/root   `   
+パスを通すには.bashrcへどこでもいいので   
+`cd ~/rootのフォルダをインストールした場所/root   `   
 `source bin/thisroot.sh   `   
 `cd - > /dev/null`   
 を入力しておく。   
