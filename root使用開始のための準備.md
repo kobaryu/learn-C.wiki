@@ -5,7 +5,7 @@ c++,Pythonで動く
 
 # install     
     
-bash on windowsでの利用方法は[こちら]()
+bash on windowsでの利用方法は[こちら](https://github.com/kobaryu/learn-C/wiki/Bash-on-windows#bash-on-windows%E3%81%A7%E3%81%AEroot%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
 # 参考URL    
 root公式ホームページ　　　　　　　　　　　　　　　　　　　: https://root.cern.ch/    
