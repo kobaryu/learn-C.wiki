@@ -6,14 +6,16 @@ Welcome to the learn-C wiki!
 
 # 目次   
 ## **C++**  
+
      
   
 ## **ROOT**  
+使用開始のための準備   
 [String->数値型の変換](https://github.com/kobaryu/learn-C/wiki/ROOT%E5%86%85%E3%81%A7%E3%81%AEstring---%E6%95%B0%E5%80%A4%E5%9E%8B%E5%A4%89%E6%8F%9B)    
 [TDirectory](https://github.com/kobaryu/learn-C/wiki/TDirectory)   
    
 ## **OpenCV**
-   
+使用開始のための準備      
    
 ## **その他**     
 ### [bash on windows](https://github.com/kobaryu/learn-C/wiki/Bash-on-windows)
