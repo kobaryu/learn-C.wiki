@@ -10,7 +10,7 @@ Welcome to the learn-C wiki!
      
   
 ## **ROOT**  
-使用開始のための準備   
+[使用開始のための準備](https://github.com/kobaryu/learn-C/wiki/root%E4%BD%BF%E7%94%A8%E9%96%8B%E5%A7%8B%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%BA%96%E5%82%99)   
 [String->数値型の変換](https://github.com/kobaryu/learn-C/wiki/ROOT%E5%86%85%E3%81%A7%E3%81%AEstring---%E6%95%B0%E5%80%A4%E5%9E%8B%E5%A4%89%E6%8F%9B)    
 [TDirectory](https://github.com/kobaryu/learn-C/wiki/TDirectory)   
    
