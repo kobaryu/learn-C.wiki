@@ -1,4 +1,4 @@
-Welcome to the learn-C wiki!
+Welcome to the learn-C wiki!   
 主にC++の使い方についての自分のための備忘録です。
 
 標準的な使い方とopencv,rootの使い方についてもまとめる予定です。
