@@ -38,8 +38,8 @@ GUIを表示させるためにはXサーバーをWindowsでインストールす
 今回はrootのホームページからUbuntu16用コンパイル済みのファイルをダウンロードして対応   
 
 パスを通すには.bashrcへ   
-`cd ~/local/root   `
-`source bin/thisroot.sh   `
+`cd ~/local/root   `   
+`source bin/thisroot.sh   `   
 `cd - > /dev/null`   
 を入力しておく。   
     
