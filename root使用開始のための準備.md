@@ -8,7 +8,11 @@ c++,Pythonで動く
 bash on windowsでの利用方法は[こちら](https://github.com/kobaryu/learn-C/wiki/Bash-on-windows#bash-on-windows%E3%81%A7%E3%81%AEroot%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
 # 参考URL    
-root公式ホームページ　　　　　　　　　　　　　　　　　　　: https://root.cern.ch/    
-root公式ダウンロードページ　　　　　　　　　　　　　　　　: https://root.cern.ch/downloading-root    
-高エネルギー宇宙物理学のための ROOT 入門　　　　　　　　　: https://github.com/akira-okumura/RHEA    
-粒子物理のためのコンピューティングサマースクール講習会資料: https://wiki.kek.jp/pages/viewpage.action?pageId=64586320
+root公式ホームページ:     
+https://root.cern.ch/    
+root公式ダウンロードページ:     
+https://root.cern.ch/downloading-root    
+高エネルギー宇宙物理学のための ROOT 入門:     
+https://github.com/akira-okumura/RHEA    
+粒子物理のためのコンピューティングサマースクール講習会資料:    
+https://wiki.kek.jp/pages/viewpage.action?pageId=64586320
