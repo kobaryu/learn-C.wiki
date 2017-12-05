@@ -21,4 +21,4 @@ Welcome to the learn-C wiki!
 ### **bash on Windows**   
 [bash on windows](https://github.com/kobaryu/learn-C/wiki/Bash-on-windows)   
 [bash on windowsでのjupyter notebookの設定方法](https://github.com/kobaryu/learn-C/wiki/Bush-on-Windows-%E3%81%A7%E3%81%AEjupyter-notebook-%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)   
-[bush on windows でのドライブマウントの仕方]()
+[bush on windows でのドライブマウントの仕方](https://github.com/kobaryu/learn-C/wiki/Bash-on-windows%E3%81%A7%E3%81%AE%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E3%83%9E%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E4%BB%95%E6%96%B9)
