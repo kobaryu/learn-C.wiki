@@ -19,3 +19,4 @@ Welcome to the learn-C wiki!
    
 ## **その他**     
 ### [bash on windows](https://github.com/kobaryu/learn-C/wiki/Bash-on-windows)
+### [bash on windowsでのjupyter notebookの設定方法](https://github.com/kobaryu/learn-C/wiki/Bush-on-Windows-%E3%81%A7%E3%81%AEjupyter-notebook-%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
