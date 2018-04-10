@@ -16,6 +16,8 @@ Welcome to the learn-C wiki!
    
 ## **OpenCV**
 使用開始のための準備      
+    
+[stream処理の実装](https://github.com/kobaryu/learn-C/wiki/openCV%E3%81%A7%E3%81%AEStream%E3%81%AE%E5%AE%9F%E8%A3%85(%E7%B7%A8%E9%9B%86%E4%B8%AD))    
    
 ## **その他**     
 ### **bash on Windows**   
