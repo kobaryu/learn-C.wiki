@@ -28,4 +28,4 @@ Welcome to the learn-C wiki!
     
 ### **gitの使い方**     
     
-[Visual Studioの既存のソリューションの上げ方](https://github.com/kobaryu/learn-C/wiki/Visual-Studio%E3%81%AE%E6%97%A2%E5%AD%98%E3%81%AE%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E4%B8%8A%E3%81%92%E6%96%B9)
+[Visual Studioの既存のソリューションの上げ方(編集中)](https://github.com/kobaryu/learn-C/wiki/Visual-Studio%E3%81%AE%E6%97%A2%E5%AD%98%E3%81%AE%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E4%B8%8A%E3%81%92%E6%96%B9)
