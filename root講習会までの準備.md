@@ -88,16 +88,16 @@ https://cmake.org/download/へ移動し、最新版のcmakeファイルをイン
 `curl -O https://root.cern.ch/download/root_v6.12.06.source.tar.gz`    
 を打ち込み最新版のrootのソースをダウンロード    
 `cd /usr/local`     
-`sudo tar zxvf ˜/root_v6.08.06.source.tar.gz`          
-`sudo mkdir root-6.08.06/cmake_build`     
-`cd root-6.08.06/cmake_build`     
+`sudo tar zxvf ˜/root_v6.12.06.source.tar.gz`          
+`sudo mkdir root-6.12.06/cmake_build`     
+`cd root-6.12.06/cmake_build`     
 `sudo cmake ..`     
 `sudo make -j 4`               
 を順番に実行する。     
      
 インストールが終わったら,    
 ./bashrc を開き      
-`cd /usr/local/root-6.08.06/cmake_build`     
+`cd /usr/local/root-6.12.06/cmake_build`     
 `source bin/thisroot.sh`     
 `cd - > /dev/null`     
 の3行を中身に追加する。    
