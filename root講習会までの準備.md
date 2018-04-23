@@ -45,9 +45,9 @@ http://vboxmania.net/content/%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82
 ターミナル上で     
 `LANG=C xdg-user-dirs-gtk-update`     
 と打ち込み、エンターを押す。あとは指示に従って進めれば英語表記に変わる.(ex ダウンロード -> Download)     
+参考: http://www.widesnow.com/entry/2016/03/30/232810     
      
-
-     
+      
 ## git,Cmake,g++のインストール     
 ### g++、curlのインストール     
 `sudo apt-get install g++`     
@@ -61,7 +61,14 @@ g++はちなみに他の開発用ソフトウェアと一括で
 ### Cmakeのインストール(先にg++入れないと入らない)
 https://cmake.org/download/へ移動し、最新版のcmakeファイルをインストール     
 (cmake-3.11.1.tar.gzというファイル)     
-
+もしくは      
+`wget https://cmake.org/files/v3.11/cmake-3.11.1.tar.gz`
+をターミナル上で実行         
+その後、ファイルをダウンロードしたディレクトリへ移動し,    
+`tar xvf cmake-3.6.2.tar.gz`     
+`./bootstrap && make && sudo make install`     
+を順次実行する。     
+      
 参考URL: https://qiita.com/koara-local/items/9d01c6bb9dd93563b7c6     
      
 ### gitのインストール     
@@ -86,8 +93,25 @@ https://cmake.org/download/へ移動し、最新版のcmakeファイルをイン
 `cd root-6.08.06/cmake_build`     
 `sudo cmake ..`     
 `sudo make -j 4`               
-を順番に実行する。各コマンドの意味は各自参考文献を読むなりググるなりして調べておいてください。     
-参考文献:https://github.com/akira-okumura/RHEA/releasesのPDF     
+を順番に実行する。     
+     
+インストールが終わったら,    
+./bashrc を開き      
+`cd /usr/local/root-6.08.06/cmake_build`     
+`source bin/thisroot.sh`     
+`cd - > /dev/null`     
+の3行を中身に追加する。    
+書き直したら、ターミナルを再起動or 
+`source ˜/.bashrc`     
+を実行してください。その後は、     
+`echo $ROOTSYS`    
+`echo $PATH`    
+`echo $PYTHONPATH`         
+`root`     
+をそれぞれ実行し、正常に動くことを確かめてください。     
+各コマンドの意味は各自参考文献を読むなりググるなりして調べておいてください。     
+      
+参考文献:https://github.com/akira-okumura/RHEA/releases のRHEA_v1.4.pdf     
      
      
 ## 日本語対応のTexをインストール     
