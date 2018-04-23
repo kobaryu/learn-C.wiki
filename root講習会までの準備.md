@@ -96,6 +96,9 @@ https://cmake.org/download/へ移動し、最新版のcmakeファイルをイン
 `cd RHEA`     
 `make`     
 を実行しちゃんと動くかを確かめる。      
+     
+参考 : http://wright.mydns.jp/?p=273     
+
 ## 簡単なターミナルコマンドの練習    
 [ここ](https://github.com/kobaryu/learn-C/wiki/linux%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)に書いてあるコマンドを    
 一通り何ができるかを読んで実際に自分で遊んでみる.     
