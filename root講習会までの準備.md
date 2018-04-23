@@ -7,12 +7,15 @@ windowsの人
 ・Virtual BoxでUbuntuを起動し必要な設定を行う。    
     
 以下はwindows,linux共通    
-・git,cmakeのインストール     
+・git,cmake,g++のインストール     
 ・ROOTのインストール    
 ・日本語対応のTexをインストール
 (・簡単なターミナルコマンドの練習)    
 (・簡単なROOTの機能のお試し)    
+・自分のgitのアカウントを作成する.     
+     
     
+        
 # 手順    
 ## Virtual Boxのインストール    
 https://www.virtualbox.org/wiki/Downloads    
