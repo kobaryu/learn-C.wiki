@@ -53,6 +53,9 @@ http://vboxmania.net/content/%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82
 `sudo apt-get install g++`     
 `sudo apt-get install curl`     
 とそれぞれ打ち込んでインストール。パスワード聞かれるので入れる。    
+g++はちなみに他の開発用ソフトウェアと一括で
+`sudo apt-get install build-essential`     
+を使用しても入れることが可能
 (ちなみに以下の作業でソフトがないと言われたら大抵`sudo apt-get install "ソフト名" `で大体は入ります。)     
      
 ### Cmakeのインストール(先にg++入れないと入らない)
@@ -72,7 +75,7 @@ https://cmake.org/download/へ移動し、最新版のcmakeファイルをイン
 `git clone https://github.com/akira-okumura/RHEA.git`
 を実行して正常に動くか確認してください。      
      
-## ROOTのインストール    
+## ROOTのインストール(cmake,makeが使えないと入れれない.)    
 詳細は以下のHPの奥村さんのページのPDFファイルから読んでください.     
 `cd ˜`     
 `curl -O https://root.cern.ch/download/root_v6.12.06.source.tar.gz`    
