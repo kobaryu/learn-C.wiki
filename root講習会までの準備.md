@@ -53,7 +53,8 @@ http://vboxmania.net/content/%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82
 `sudo apt-get install g++`     
 `sudo apt-get install curl`     
 とそれぞれ打ち込んでインストール。パスワード聞かれるので入れる。    
-
+(ちなみに以下の作業でソフトがないと言われたら大抵`sudo apt-get install "ソフト名" `で大体は入ります。)     
+     
 ### Cmakeのインストール(先にg++入れないと入らない)
 https://cmake.org/download/へ移動し、最新版のcmakeファイルをインストール     
 (cmake-3.11.1.tar.gzというファイル)     
