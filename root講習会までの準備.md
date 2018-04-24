@@ -12,7 +12,7 @@ windowsの人
 ・[日本語対応のTexをインストール](https://github.com/kobaryu/learn-C/wiki/root%E8%AC%9B%E7%BF%92%E4%BC%9A%E3%81%BE%E3%81%A7%E3%81%AE%E6%BA%96%E5%82%99#%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%AF%BE%E5%BF%9C%E3%81%AEtex%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)     
 (・[簡単なターミナルコマンドの練習](https://github.com/kobaryu/learn-C/wiki/root%E8%AC%9B%E7%BF%92%E4%BC%9A%E3%81%BE%E3%81%A7%E3%81%AE%E6%BA%96%E5%82%99#%E7%B0%A1%E5%8D%98%E3%81%AA%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E7%B7%B4%E7%BF%92))    
 (・[簡単なROOTの機能のお試し](https://github.com/kobaryu/learn-C/wiki/root%E8%AC%9B%E7%BF%92%E4%BC%9A%E3%81%BE%E3%81%A7%E3%81%AE%E6%BA%96%E5%82%99#%E7%B0%A1%E5%8D%98%E3%81%AAroot%E3%81%AE%E6%A9%9F%E8%83%BD%E3%81%AE%E3%81%8A%E8%A9%A6%E3%81%97))    
-・[自分のgitのアカウントを作成する.]()     
+・[自分のgithubのアカウントを作成する.](https://github.com/kobaryu/learn-C/wiki/root%E8%AC%9B%E7%BF%92%E4%BC%9A%E3%81%BE%E3%81%A7%E3%81%AE%E6%BA%96%E5%82%99#github%E3%81%AE%E7%99%BB%E9%8C%B2)     
      
     
         
@@ -138,6 +138,6 @@ https://cmake.org/download/へ移動し、最新版のcmakeファイルをイン
 ## 簡単なROOTの機能のお試し    
 余裕があればインターネットで探して簡単なグラフとか描いてみるとよい。     
 
-## githubの登録      
+## 自分のgithubのアカウントを作成する      
 https://github.com/　へ行き、自分のアカウントを指示に従って登録する。     
-(ROOT講習会の質問はgithubを使うので必須)
+(ROOT講習会の質問はgithubを使うので必須)     
