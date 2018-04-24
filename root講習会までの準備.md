@@ -14,7 +14,7 @@ windowsの人
 (・[簡単なROOTの機能のお試し](https://github.com/kobaryu/learn-C/wiki/root%E8%AC%9B%E7%BF%92%E4%BC%9A%E3%81%BE%E3%81%A7%E3%81%AE%E6%BA%96%E5%82%99#%E7%B0%A1%E5%8D%98%E3%81%AAroot%E3%81%AE%E6%A9%9F%E8%83%BD%E3%81%AE%E3%81%8A%E8%A9%A6%E3%81%97))    
 ・[自分のgithubのアカウントを作成する.](https://github.com/kobaryu/learn-C/wiki/root%E8%AC%9B%E7%BF%92%E4%BC%9A%E3%81%BE%E3%81%A7%E3%81%AE%E6%BA%96%E5%82%99#github%E3%81%AE%E7%99%BB%E9%8C%B2)     
      
-・[テキストエディタ(emacs)をインストール]()     
+・[テキストエディタ(emacs)をインストール](https://github.com/kobaryu/learn-C/wiki/root%E8%AC%9B%E7%BF%92%E4%BC%9A%E3%81%BE%E3%81%A7%E3%81%AE%E6%BA%96%E5%82%99#%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BFemacs%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)     
     
         
 # 手順    
