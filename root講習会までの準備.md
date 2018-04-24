@@ -14,6 +14,7 @@ windowsの人
 (・[簡単なROOTの機能のお試し](https://github.com/kobaryu/learn-C/wiki/root%E8%AC%9B%E7%BF%92%E4%BC%9A%E3%81%BE%E3%81%A7%E3%81%AE%E6%BA%96%E5%82%99#%E7%B0%A1%E5%8D%98%E3%81%AAroot%E3%81%AE%E6%A9%9F%E8%83%BD%E3%81%AE%E3%81%8A%E8%A9%A6%E3%81%97))    
 ・[自分のgithubのアカウントを作成する.](https://github.com/kobaryu/learn-C/wiki/root%E8%AC%9B%E7%BF%92%E4%BC%9A%E3%81%BE%E3%81%A7%E3%81%AE%E6%BA%96%E5%82%99#github%E3%81%AE%E7%99%BB%E9%8C%B2)     
      
+・[テキストエディタ(emacs)をインストール]()     
     
         
 # 手順    
@@ -141,3 +142,12 @@ https://cmake.org/download/へ移動し、最新版のcmakeファイルをイン
 ## 自分のgithubのアカウントを作成する      
 https://github.com/　へ行き、自分のアカウントを指示に従って登録する。     
 (ROOT講習会の質問はgithubを使うので必須)     
+     
+## テキストエディタ(Emacs)をインストール     
+ターミナル上で     
+`sudo apt-get install emacs24 emacs24-el`     
+を実行     
+インストール終わったら、`emacs`と打って正常に起動するか確かめる。    
+     
+参考URL: http://www.aise.ics.saitama-u.ac.jp/~gotoh/WritingEnvironmentOnUbuntu1404ja.html     
+(Emacsコマンドまとめ) https://qiita.com/katsuta/items/7d492889820008d55e3b      
