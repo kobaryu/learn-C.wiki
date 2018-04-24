@@ -137,3 +137,7 @@ https://cmake.org/download/へ移動し、最新版のcmakeファイルをイン
       
 ## 簡単なROOTの機能のお試し    
 余裕があればインターネットで探して簡単なグラフとか描いてみるとよい。     
+
+## githubの登録      
+https://github.com/　へ行き、自分のアカウントを指示に従って登録する。     
+(ROOT講習会の質問はgithubを使うので必須)
