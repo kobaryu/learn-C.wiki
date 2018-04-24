@@ -68,7 +68,11 @@ https://cmake.org/download/へ移動し、最新版のcmakeファイルをイン
 `tar xvf cmake-3.6.2.tar.gz`     
 `./bootstrap && make && sudo make install`     
 を順次実行する。     
-      
+これが終わったら、ROOTをインストールする際に求められるので    
+`sudo apt-get install libxpm-dev`     
+`sudo apt-get install libxft-dev`     
+`sudo apt-get install libxext-dev`     
+を実行実行し必要なライブラリを先にインストールしておく。    
 参考URL: https://qiita.com/koara-local/items/9d01c6bb9dd93563b7c6     
      
 ### gitのインストール     
