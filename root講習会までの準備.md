@@ -100,6 +100,14 @@ https://cmake.org/download/へ移動し、最新版のcmakeファイルをイン
 `sudo make -j 4`               
 を順番に実行する。     
      
+(どうしてもうまくいかない場合はバイナリーver.をインストールしてください.)     
+やり方     
+`$ cd ˜`    
+`$ curl -O https://root.cern.ch/download/root_v6.08.06.macosx64-10.12-clang80.tar.gz`    
+`$ cd /usr/local`    
+`$ sudo tar zxvf ˜/root_v6.08.06.macosx64-10.12-clang80.tar.gz`     
+そうすると、/usr/local/root/　内に諸々のファイルが展開されています。     
+          
 インストールが終わったら,    
 ./bashrc を開き      
 `cd /usr/local/root-6.12.06/cmake_build`     
@@ -137,8 +145,9 @@ https://cmake.org/download/へ移動し、最新版のcmakeファイルをイン
 一通り何ができるかを読んで実際に自分で遊んでみる.     
       
 ## 簡単なROOTの機能のお試し    
+参考の第1,2章辺りを読んで色々試してみる。     
 余裕があればインターネットで探して簡単なグラフとか描いてみるとよい。     
-
+参考: https://github.com/akira-okumura/RHEA/releases/tag/v1.5
 ## 自分のgithubのアカウントを作成する      
 https://github.com/　へ行き、自分のアカウントを指示に従って登録する。     
 (ROOT講習会の質問はgithubを使うので必須)     
