@@ -111,6 +111,7 @@ https://cmake.org/download/へ移動し、最新版のcmakeファイルをイン
 インストールが終わったら,    
 ./bashrc を開き      
 `cd /usr/local/root-6.12.06/cmake_build`     
+(バイナリーverのときは`cd /usr/local/root/`)     
 `source bin/thisroot.sh`     
 `cd - > /dev/null`     
 の3行を中身に追加する。    
